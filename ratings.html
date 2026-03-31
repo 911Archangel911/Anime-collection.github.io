@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Оценки по сезонам</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <h1>AnimeTracker</h1>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="collection.html">Просмотр</a>
+        <a href="ratings.html">Оценки</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle">Тёмная тема</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Поставить оценку</h2>
+      <form id="ratingForm">
+        <div class="form-grid">
+          <input type="text" id="ratingTitle" placeholder="Название аниме" required />
+          <input type="number" id="ratingSeason" placeholder="Сезон" min="1" required />
+          <input type="number" id="ratingValue" placeholder="Оценка (1-10)" min="1" max="10" required />
+        </div>
+        <button type="submit">Сохранить оценку</button>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Список оценок</h2>
+      <div id="ratingList" class="list"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Оценивание сезонов аниме</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

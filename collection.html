@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Просмотр аниме</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <h1>AnimeTracker</h1>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="collection.html">Просмотр</a>
+        <a href="ratings.html">Оценки</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle">Тёмная тема</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Добавить аниме</h2>
+      <form id="animeForm">
+        <div class="form-grid">
+          <input type="text" id="title" placeholder="Название аниме" required />
+          <input type="number" id="season" placeholder="Сезон" min="1" required />
+          <input type="number" id="watched" placeholder="Просмотрено серий" min="0" required />
+          <input type="number" id="total" placeholder="Всего серий" min="1" required />
+        </div>
+        <button type="submit">Добавить</button>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Моя коллекция</h2>
+      <div id="animeList" class="list"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Учёт просмотра аниме</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
